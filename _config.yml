@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "Nicolas Harvie"
 title_separator          : "-"
 name                     : &name "Nicolas Harvie"
-description              : &description "Information economics in financial markets"
+description              : &description "Information and behavior in financial markets"
 url                      : https://nicolasharvie.com # the base hostname & protocol for your site
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "academicpages/academicpages.github.io"
@@ -133,6 +133,8 @@ include:
   - _pages
   - files
 exclude:
+  - AGENTS.md
+  - CLAUDE.md
   - "*.sublime-project"
   - "*.sublime-workspace"
   - .asset-cache
