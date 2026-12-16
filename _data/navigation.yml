@@ -16,5 +16,5 @@ main:
       url: /blog/
     # - title: "Code"
     #   url: /code_fr/
-    - title: "CV"
-      url: /files/Nicolas_Harvie_CVFrancais.pdf
+    - title: "CV (en anglais)"
+      url: /files/Nicolas_Harvie_CVEnglish.pdf
